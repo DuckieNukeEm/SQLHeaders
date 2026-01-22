@@ -1,0 +1,18 @@
+# SQL Validator Requirements
+# This package uses only standard library modules for core functionality
+
+# Optional dependencies for enhanced features
+# Install with: pip install sql-validator[git,sql,dev]
+
+# Git integration (optional)
+# gitpython>=3.1.0
+
+# Enhanced SQL parsing (optional) 
+# sqlparse>=0.4.0
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
+# black>=22.0.0
+# flake8>=5.0.0
+# mypy>=0.990
